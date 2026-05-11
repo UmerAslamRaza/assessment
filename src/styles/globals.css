@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&display=swap');
+@import "tailwindcss";
+
+:root {
+  --font-display: 'Cinzel', 'Palatino Linotype', Georgia, serif;
+  --panel: rgba(255, 255, 255, 0.05);
+  --panel-strong: rgba(255, 255, 255, 0.09);
+  --stroke: rgba(255, 255, 255, 0.14);
+  --accent: #ffe8ec;
+  --accent-strong: #ffffff;
+  --good: #4ade80;
+  --bad: #ff8fa3;
+  --muted: rgba(255, 230, 235, 0.50);
+}
+
+@layer base {
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Trebuchet MS", "Avenir Next", "Segoe UI", sans-serif;
+    color: #fff8f9;
+    /* Maroon (mehroon) velvet — deep crimson with white felt texture */
+    background:
+      repeating-linear-gradient(
+        45deg,
+        rgba(255, 255, 255, 0.013) 0px,
+        rgba(255, 255, 255, 0.013) 1px,
+        transparent 1px,
+        transparent 20px
+      ),
+      repeating-linear-gradient(
+        -45deg,
+        rgba(255, 255, 255, 0.013) 0px,
+        rgba(255, 255, 255, 0.013) 1px,
+        transparent 1px,
+        transparent 20px
+      ),
+      radial-gradient(ellipse 85% 52% at 50% 26%, rgba(160, 20, 48, 0.50), transparent 68%),
+      radial-gradient(ellipse 60% 28% at 50% 0%, rgba(255, 220, 230, 0.07), transparent 52%),
+      linear-gradient(175deg, #3d0917 0%, #280610 48%, #1c040c 100%);
+    -webkit-font-smoothing: antialiased;
+  }
+}
